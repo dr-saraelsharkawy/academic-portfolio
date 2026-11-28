@@ -1699,6 +1699,9 @@ body {
 }
 
 .enter-btn {
+    position: absolute;
+    left: 58%;
+    top: 78%;
     padding: 14px 35px;
     background: rgb(0, 86, 252);
     color: #faf6f6;
