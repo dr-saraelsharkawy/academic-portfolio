@@ -1682,8 +1682,10 @@ body {
     justify-content: flex-end;
     align-items: center;
     flex-direction: column;
-
-    padding-bottom: 70px;
+    
+    
+    padding-bottom: 110px;
+    padding-left: 60px;
 }
 
 .intro-overlay h1 {
