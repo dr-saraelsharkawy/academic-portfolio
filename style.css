@@ -1658,11 +1658,18 @@ body {
    INTRO PHOTO
 ================================================== */
 
+.intro-video {
+    position: relative;
+    height: 100vh;
+    height: 100svh;
+    margin-top: -60px;
+    z-index: 1001;
+}
+
 .intro-photo {
     display: block;
     width: 100%;
-    height: calc(100vh - 60px);
-    height: calc(100svh - 60px);
+    height: 100%;
     object-fit: cover;
     object-position: center;
 }
@@ -1960,6 +1967,10 @@ body {
 
     /* INTRO Photo */
 
+    .intro-video {
+        margin-top: -95px;
+    }
+    
 .intro-photo {
     width: 100%;
     height: 100%;
