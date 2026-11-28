@@ -1957,16 +1957,14 @@ body {
     }
 
 
-    /* INTRO VIDEO */
-    .intro-video {
-        height: calc(100vh - 0px);
-    }
+    /* INTRO Photo */
 
-    .intro-video video {
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
-    }
+.intro-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
 
     .intro-overlay {
         padding-bottom: 35px;
