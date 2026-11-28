@@ -14,9 +14,11 @@
 
 <body>
 
-
 <section class="intro-video">
-    <img src="my.jpg" alt="Introduction Photo" class="intro-photo">
+    <picture>
+        <source media="(max-width: 600px)" srcset="my-portrait.jpg">
+        <img src="my.jpg" alt="Introduction Photo" class="intro-photo">
+    </picture>
 
     <div class="intro-overlay">
 
