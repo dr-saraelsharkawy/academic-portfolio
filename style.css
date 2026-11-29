@@ -3343,3 +3343,50 @@ body {
 .skill p {
     margin: 8px 0;
 }
+
+@media (min-width: 901px) {
+    .about-content {
+        max-width: 56%;
+    }
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        background: #ffffff;
+        z-index: 2000;
+    }
+}
+
+.research-card p,
+.publication-card h3,
+.project-card p,
+.conference-card h3,
+.conference-card li,
+.engagement-card h3,
+.engagement-card p {
+    text-align: left;
+}
+
+.site-footer {
+    background: #16204a;
+    color: #ffffff;
+    text-align: center;
+    padding: 28px 20px;
+    font-size: 14px;
+}
+
+.site-footer p {
+    margin: 6px 0;
+}
+
+.site-footer a {
+    color: #fbf1cf;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+
