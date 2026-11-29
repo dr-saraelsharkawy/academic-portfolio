@@ -3274,3 +3274,51 @@ body {
     letter-spacing: .05em;
     text-transform: uppercase;
 }
+
+    }
+
+.email-toggle-input {
+    display: none;
+}
+
+.email-toggle-btn {
+    cursor: pointer;
+}
+
+.email-panel {
+    display: none;
+    margin-top: 24px;
+}
+
+.email-toggle-input:checked ~ .email-panel {
+    display: block;
+}
+
+.contact-email {
+    margin: 10px 0;
+    font-size: 17px;
+    color: #333;
+}
+
+.contact-email a {
+    color: #6d5efc;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.contact-email a:hover {
+    text-decoration: underline;
+}
+
+.email-label {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: #eef0ff;
+    color: #4a3fd6;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+}
