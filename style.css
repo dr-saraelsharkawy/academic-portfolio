@@ -1796,69 +1796,150 @@ body {
 /* ==================================================
    INTRO PHOTO
 ================================================== */
-
-.intro-video {
+.intro-new {
     position: relative;
-    height: 100vh;
-    height: 100svh;
+    min-height: 100vh;
+    min-height: 100svh;
     margin-top: -60px;
     z-index: 1001;
+    overflow: hidden;
+    background: #f4f0e5;
 }
 
-.intro-video picture {
+.intro-new picture {
     display: block;
-    height: 100%;
+    position: absolute;
+    inset: 0;
 }
 
-.intro-photo {
+.intro-new-bg {
     display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 25%;
+    object-position: center center;
 }
 
-.intro-overlay {
-    position: absolute;
-    inset: 0;
-
+.intro-new-inner {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    min-height: 100svh;
     display: flex;
-    justify-content: flex-end;
-    align-items: center;
     flex-direction: column;
-    
-    
-    padding-bottom: 110px;
-    padding-left: 60px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 24px;
+    box-sizing: border-box;
 }
 
-.intro-overlay h1 {
-    font-size: 60px;
-    margin-bottom: 15px;
+.intro-new-photos {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 34px;
 }
 
-.intro-overlay p {
-    font-size: 24px;
-    margin-bottom: 35px;
+.intro-new-photos img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(20, 25, 60, .18);
 }
 
-.enter-btn {
-    position: absolute;
-    left: 58%;
-    top: 78%;
-    padding: 14px 35px;
+.intro-new-kicker {
+    margin: 0 0 10px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .32em;
+    text-transform: uppercase;
+    color: #6d5efc;
+}
+
+.intro-new h1 {
+    margin: 0 0 14px;
+    font-size: 58px;
+    line-height: 1.1;
+    font-weight: 700;
+    color: #16204a;
+}
+
+.intro-new-roles {
+    margin: 0 0 34px;
+    font-size: 17px;
+    font-weight: 500;
+    color: #4a5470;
+}
+
+.intro-new-btn {
+    display: inline-block;
+    padding: 15px 38px;
     background: rgb(0, 86, 252);
-    color: #faf6f6;
+    color: #fff;
     text-decoration: none;
     border-radius: 30px;
     font-weight: 600;
+    font-size: 16px;
     transition: .3s;
 }
 
-.enter-btn:hover {
+.intro-new-btn:hover {
     transform: translateY(-3px);
+    background: #0049d6;
+}
+@media (max-width: 900px) {
+    .intro-new h1 {
+        font-size: 44px;
+    }
+
+    .intro-new-photos img {
+        width: 180px;
+        height: 180px;
+    }
 }
 
+@media (max-width: 600px) {
+    .intro-new {
+        margin-top: -95px;
+    }
+
+    .intro-new-inner {
+        padding: 30px 20px;
+    }
+
+    .intro-new-photos {
+        gap: 12px;
+        margin-bottom: 28px;
+    }
+
+    .intro-new-photos img {
+        width: 46%;
+        max-width: 165px;
+        height: 165px;
+        border-radius: 14px;
+    }
+
+    .intro-new-kicker {
+        font-size: 11px;
+        letter-spacing: .26em;
+    }
+
+    .intro-new h1 {
+        font-size: 33px;
+        margin-bottom: 10px;
+    }
+
+    .intro-new-roles {
+        font-size: 13px;
+        margin-bottom: 26px;
+    }
+
+    .intro-new-btn {
+        padding: 13px 28px;
+        font-size: 14px;
+    }
+}
 
 /* ==================================================
    RESPONSIVE DESIGN
