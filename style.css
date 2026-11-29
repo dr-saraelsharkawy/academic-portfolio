@@ -3118,3 +3118,24 @@ body {
         border-radius: 12px;
     }
 }
+
+.about-title {
+    position: relative;
+    z-index: 2;
+    margin: 0 0 0 40px;
+    font-size: 34px;
+    font-weight: 700;
+    color: #16204a;
+}
+
+.about-content {
+    margin-top: 18px;
+}
+
+.about {
+    background-image: url("my.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
