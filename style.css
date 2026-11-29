@@ -1118,14 +1118,15 @@ body {
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
 }
 
 .project-card {
     background: #fffaf3;
     border-radius: 16px;
-    overflow: hidden;
+    border-top: 4px solid #6d5efc;
+    padding: 28px 26px 26px;
     box-shadow: 0 10px 25px rgba(0,0,0,0.05);
     transition: 0.3s;
 }
@@ -1134,28 +1135,43 @@ body {
     transform: translateY(-8px);
 }
 
-.project-card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-}
-
-.project-info {
-    padding: 20px;
-}
-
-.project-info h3 {
+.project-meta {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
     color: #6d5efc;
-    margin-bottom: 10px;
-    font-size: 16px;
+    margin-bottom: 12px;
 }
 
-.project-info p {
+.project-card h3 {
+    color: #1a1a2e;
+    margin-bottom: 14px;
+    font-size: 21px;
+    line-height: 1.3;
+}
+
+.project-card p {
     color: #444;
-    font-size: 14px;
-    line-height: 1.6;
+    font-size: 14.5px;
+    line-height: 1.7;
+    margin-bottom: 18px;
 }
 
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tags span {
+    background: #f0eeff;
+    color: #6d5efc;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
 
 /* ==================================================
    WORKSHOPS
