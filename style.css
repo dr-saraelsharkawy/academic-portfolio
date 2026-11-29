@@ -3322,3 +3322,16 @@ body {
     letter-spacing: .05em;
     text-transform: uppercase;
 }
+
+.pub-first {
+    display: inline-block;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #16204a;
+    background: #fbf1cf;
+    border-radius: 20px;
+    padding: 4px 10px;
+    margin: 0 0 10px;
+}
