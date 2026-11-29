@@ -3139,3 +3139,36 @@ body {
     background-repeat: no-repeat;
 }
 
+@media (max-width: 900px) {
+
+    .about {
+        padding: 60px 20px;
+    }
+
+    .about-title {
+        margin: 0 0 18px;
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .about-photo {
+        position: static;
+        display: block;
+        width: 200px;
+        height: 200px;
+        margin: 0 auto 26px;
+    }
+
+    .bottom-photo {
+        width: 160px;
+        height: 160px;
+        margin: 26px auto 0;
+    }
+
+    .about-content {
+        margin: 0;
+        font-size: 16px;
+        line-height: 1.7;
+        text-align: left;
+    }
+}
